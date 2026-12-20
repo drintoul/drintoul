@@ -21,7 +21,7 @@ Self-hosted RAG chatbot that indexes a website once, then answers visitor questi
 Recovered dependency visibility from an enterprise Tableau environment where hundreds of unmanaged, unversioned workbooks had accumulated, so database teams could assess downstream impact of schema changes before breaking dashboards.
 
 ### [IBM Data Science Capstone](https://github.com/drintoul/ibm-applied-data-science)
-[Geospatial clustering for CoreLife Eatery Florida site selection](https://github.com/drintoul/ibm-applied-data-science): geocoding, demographic and Foursquare venue data, clustered candidate neighbourhoods in Jacksonville, Orlando, South Florida and Tampa Bay.
+Geospatial clustering for CoreLife Eatery Florida site selection: geocoding, demographic and Foursquare venue data, clustered candidate neighbourhoods in Jacksonville, Orlando, South Florida and Tampa Bay.
 
 ### [Neighbourhood Similarity Finder](https://github.com/drintoul/neighbours)
 Enter an address and find nearby neighbourhoods with a similar mix of amenities, ranked by cosine similarity over OpenStreetMap POI profiles. No API keys, no accounts, no quotas.
