@@ -1,4 +1,3 @@
-
 # David R. Rintoul, CISSP
 
 **AI Solutions Architect | Agentic AI with Guardrails, Data Governance and Security | CISSP, CDMP, CAIP**
@@ -9,23 +8,23 @@ Twenty-plus years across enterprise software, data systems and product leadershi
 
 ## Featured Projects
 
-### Is It Canadian?
+### [Is It Canadian?](https://github.com/drintoul/is-it-canadian)
 Evidence-grounded agentic AI that searches and scrapes authoritative sources, uses an LLM for classification, then deterministically verifies its cited evidence before accepting the result.
 
-### Local AI Stack
+### [Local AI Stack](https://github.com/drintoul/local-ai-stack)
 Self-hosted local AI stack in a single Docker Compose deployment: Ollama model inference, web scraping and Playwright browser automation exposed to agents over MCP, SearXNG search, and Langfuse observability. No outbound LLM calls.
 
-### Chatbot Concierge
+### [Chatbot Concierge](https://github.com/drintoul/chatbot-concierge)
 Self-hosted RAG chatbot that indexes a website once, then answers visitor questions from that persistent corpus through checkpointed LangGraph workflows, using local Ollama models and a self-hosted Firecrawl pipeline. Includes an embeddable chat widget and an audit log of every question and outcome.
 
-### Neighbourhood Similarity Finder
-Enter an address and find nearby neighbourhoods with a similar mix of amenities, ranked by cosine similarity over OpenStreetMap POI profiles. No API keys, no accounts, no quotas.
-
-### Tableau XML Parse
+### [Tableau XML Parse](https://github.com/drintoul/tableau-xml-parse)
 Recovered dependency visibility from an enterprise Tableau environment where hundreds of unmanaged, unversioned workbooks had accumulated, so database teams could assess downstream impact of schema changes before breaking dashboards.
 
-### IBM Data Science Capstone
+### [IBM Data Science Capstone](https://github.com/drintoul/ibm-applied-data-science)
 [Geospatial clustering for CoreLife Eatery Florida site selection](https://github.com/drintoul/ibm-applied-data-science): geocoding, demographic and Foursquare venue data, clustered candidate neighbourhoods in Jacksonville, Orlando, South Florida and Tampa Bay.
+
+### [Neighbourhood Similarity Finder](https://github.com/drintoul/neighbours)
+Enter an address and find nearby neighbourhoods with a similar mix of amenities, ranked by cosine similarity over OpenStreetMap POI profiles. No API keys, no accounts, no quotas.
 
 ## What I'm Building
 
@@ -72,7 +71,7 @@ At Disney, I built an AWS-hosted vulnerability pipeline correlating internal sca
 ## Education & Credentials
 
 - B.A.Sc., Computer Engineering, University of Waterloo. Co-op term: DataPrint Robotron, Dresden, Germany (1991), image database for Meissen porcelain
-- CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO | Six Sigma Green Belt (General Industry, Villanova)
+- CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO | Six Sigma Green Belt (General Industry, Villanova, 2009)
 - FOIPPA Foundations certificate (BC); repeated HIPAA training (clinical and health insurance)
 - AWS Certified AI Practitioner; Tableau Desktop Specialist
 - Executive education (multi-month programs): MIT Professional Education Digital Transformation, Wharton Business Analytics, IBM Data Science Professional Certificate
