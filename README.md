@@ -1,125 +1,82 @@
+
 # David R. Rintoul, CISSP
 
-**AI Solutions Architect building secure, self-hosted agentic AI and RAG systems for production use.**
+**AI Solutions Architect | Agentic AI with Guardrails, Data Governance and Security | CISSP, CDMP, CAIP**
 
-I build AI systems inside organizations: language models connected to trusted
-data, APIs, and enterprise tools, put into production where people depend on
-them, and designed so every answer can be traced back to its sources.
+I build AI systems that stay deployed: cited sources, access controls, audit logging, and operations that hold up after launch. I help agile companies implement AI with guardrails at department level, where decisions are close to the work.
 
-What sets the work apart is the combination behind it — hands-on AI
-engineering, CISSP security practice, and enterprise data and architecture
-experience — so security, privacy, and auditability are design requirements,
-not compliance steps added later.
+Twenty-plus years across enterprise software, data systems and product leadership at Microsoft global headquarters and Siemens headquarters in Santa Clara and Munich, plus consulting at Disney, Charles Schwab and Evernorth. Based in Abbotsford, BC, relocating to Victoria, March 2027. Dual citizen (Canada & US), authorized to work in both countries without sponsorship.
 
 ## Featured Projects
 
-### [Is It Canadian?](https://github.com/drintoul/is-it-canadian)
-
+### Is It Canadian?
 Evidence-grounded agentic AI that searches and scrapes authoritative sources, uses an LLM for classification, then deterministically verifies its cited evidence before accepting the result.
 
-### [Local AI Stack](https://github.com/drintoul/local-ai-stack)
+### Local AI Stack
+Self-hosted local AI stack in a single Docker Compose deployment: Ollama model inference, web scraping and Playwright browser automation exposed to agents over MCP, SearXNG search, and Langfuse observability. No outbound LLM calls.
 
-Self-hosted local AI stack in a single Docker Compose deployment: Ollama model inference, web scraping and Playwright browser automation exposed to agents over MCP, SearXNG search, and Langfuse observability — no outbound LLM calls.
+### Chatbot Concierge
+Self-hosted RAG chatbot that indexes a website once, then answers visitor questions from that persistent corpus through checkpointed LangGraph workflows, using local Ollama models and a self-hosted Firecrawl pipeline. Includes an embeddable chat widget and an audit log of every question and outcome.
 
-### [Chatbot Concierge](https://github.com/drintoul/chatbot-concierge)
+### Neighbourhood Similarity Finder
+Enter an address and find nearby neighbourhoods with a similar mix of amenities, ranked by cosine similarity over OpenStreetMap POI profiles. No API keys, no accounts, no quotas.
 
-Self-hosted RAG chatbot that indexes a website once — scrape, chunk, embed, and store — then answers visitor questions from that persistent corpus through two checkpointed LangGraph workflows, using local Ollama models and a self-hosted Firecrawl pipeline. It includes an embeddable chat widget and an audit log of every question and outcome.
+### Tableau XML Parse
+Recovered dependency visibility from an enterprise Tableau environment where hundreds of unmanaged, unversioned workbooks had accumulated, so database teams could assess downstream impact of schema changes before breaking dashboards.
 
-### [Neighbourhood Similarity Finder](https://github.com/drintoul/neighbours)
-
-Enter an address and find nearby neighbourhoods with a similar mix of amenities — restaurants, parks, waterfront, transit — ranked by cosine similarity over OpenStreetMap POI profiles. No API keys, no accounts, no quotas.
-
-### [Tableau XML Parse](https://github.com/drintoul/tableau-xml-parse)
-
-Built to recover dependency visibility from an enterprise Tableau environment where hundreds of unmanaged, unversioned workbooks had accumulated on network shares, allowing database teams to assess the downstream impact of schema changes before breaking dashboards.
+### IBM Data Science Capstone
+[Geospatial clustering for CoreLife Eatery Florida site selection](https://github.com/drintoul/ibm-applied-data-science): geocoding, demographic and Foursquare venue data, clustered candidate neighbourhoods in Jacksonville, Orlando, South Florida and Tampa Bay.
 
 ## What I'm Building
 
-I designed, built, and operate a self-hosted agentic AI platform used for real-world travel research and planning — the architecture is documented in [voyages-by-dave](https://github.com/drintoul/voyages-by-dave). It combines:
+I designed, built and operate a self-hosted agentic AI platform for a live travel business. Access-controlled by design, not publicly exposed. It combines:
 
-- LangGraph orchestration
-- Model Context Protocol (MCP) tools
-- Retrieval-augmented generation (RAG)
-- Qdrant vector search
-- FastAPI services
-- Ollama local inference
-- Web search and scraping
-- Source validation and citation tracking
-- Docker-based deployment
+- LangGraph orchestration with planning, subagents and context management
+- 20+ Model Context Protocol (MCP) tools
+- Retrieval-augmented generation (RAG) with required citations and source validation
+- Qdrant vector search and Neo4j knowledge graphs
+- Ollama local LLM inference on self-hosted GPU infrastructure
+- Self-hosted web crawling and browser automation
+- Langfuse observability across agent runs
+- Docker-based deployment, zero-trust security
 
-Reusable agentic workflows have reduced research tasks that previously took **2–3 hours to under 10 minutes**.
+Travel advisor research that took hours now takes under 10 minutes.
 
 ## Security & Governance
 
-Security is part of the architecture, not a separate compliance step.
+Security is part of the architecture, not a compliance step added later. AI risk and deployment readiness means grounding versus invention, data access and who can reach it, audit logging, human approval before irreversible actions, behaviour when sources are missing or stale, and controls required before deployment.
 
-As a CISSP, my work has included:
-
-- Vulnerability management and threat-intelligence integration
-- Secure, self-hosted AI architecture for sensitive data
-- Permissioned access to tools and data sources
-- Data governance, lineage, privacy, and auditability
-- Enterprise security, retention, reliability, and operational risk
-
-At **The Walt Disney Company**, I built an AWS-hosted historical
-vulnerability pipeline and automated correlation between internal
-vulnerability data and external threat intelligence to improve
-remediation prioritization.
+At Disney, I built an AWS-hosted vulnerability pipeline correlating internal scan data with external threat intelligence to improve remediation prioritization.
 
 ## Technology
 
-**AI & Agents**
-LangGraph · MCP · FastMCP · RAG · Ollama · Qdrant · Embeddings
+**Agentic AI Systems** Python, LangChain, LangGraph, MCP tool design, RAG with required citations, local LLM inference, web crawling and browser automation
 
-**Security & Governance**
-CISSP · Vulnerability Management · Threat Intelligence · Data Governance ·
-Privacy · Auditability · Operational Risk
+**Data & Knowledge Systems** Neo4j knowledge graphs, Qdrant vector search, relational (SQL) and NoSQL databases
 
-**Development**
-Python · FastAPI · Flask · Streamlit · REST APIs · JupyterLab
+**Platform & Operations** AWS (Azure/GCP adaptable), Docker, Kubernetes, Linux, self-hosted GPU infrastructure, CI/CD, self-hosted Langfuse observability, zero-trust security
 
-**Data & Analytics**
-PostgreSQL · MongoDB · Neo4j · MySQL · SQLAlchemy · Tableau · Alteryx · Dataiku
-
-**Infrastructure & DevOps**
-Docker · Linux · AWS · GitHub Actions · CI/CD · Cloudflare Tunnels
+**Governance, Privacy & Responsible AI** CISSP, CDMP, CAIP; AI risk, model evaluation and deployment readiness, audit logging, privacy compliance in regulated environments (healthcare, finance)
 
 ## Background
 
-My background spans AI architecture, cybersecurity, enterprise data systems,
-analytics, product development, and technical program leadership.
-
-Earlier in my career, I held product, program, and alliance leadership roles
-at **Microsoft** and **Siemens**.
-
-I then spent nearly a decade in safety-critical commercial diving and
-hyperbaric operations, where reliability, procedure, training, compliance,
-and operational risk were everyday responsibilities.
-
-More recently, my consulting work has included:
-
-- **Charles Schwab** — Python-based Tableau lineage and dependency
-  analysis across hundreds of workbooks
-- **Evernorth Health Services** — rebuilt Neo4j ingestion pipelines,
-  improving reliability from approximately 65% to 99.9%
-- **The Walt Disney Company** — built an AWS-hosted pipeline correlating
-  internal vulnerability scans with external threat intelligence under strict
-  data-retention requirements, improving remediation prioritization and saving
-  10+ hours of manual work per month
-
-Today, I apply that combination of enterprise technology, security,
-governance, and operational-risk experience to building practical AI systems.
+- **Voyages By Dave** Founder & AI Platform Architect, self-hosted agentic system in production for a live travel business
+- **Charles Schwab** Tableau lineage tool tracing calculated fields across hundreds of unversioned workbooks; Alteryx workflow redesign cut server load 84%
+- **Evernorth** rebuilt data pipelines, reliability from about 65% to 99.9%; foundational graph databases
+- **Disney** AWS vulnerability pipeline replacing busy work with automated correlation
+- **WellCare** ML model predicting member non-renewal, 94% accuracy, 30% retention increase from targeted outreach; reclaimed 24% of expensive, over-requested Alteryx licenses
+- **Microsoft** Senior Program Manager, global headquarters, restructured 200+ partner program; Senior Product Manager, OEM licensing
+- **Siemens** Director of Alliances, Santa Clara and Munich headquarters, $3M incremental Microsoft software revenue; Senior Product Manager, lifecycle costs cut 66%
+- **Diving & Hyperbaric Medicine** Operations & Safety Director, EMT, Certified Hyperbaric Technologist (CHT), Instructor Trainer; 150+ member volunteer program, average tenure 14 months, time-to-productivity 8 months to 3 months, zero-incident record across thousands of dives
 
 ## Education & Credentials
 
-- **B.A.Sc., Computer Engineering** — University of Waterloo
-- **CISSP** — Certified Information Systems Security Professional
-- **AWS Certified AI Practitioner**
-- **CDMP** — Certified Data Management Professional
-- **CAIP** — Certified Artificial Intelligence Practitioner
+- B.A.Sc., Computer Engineering, University of Waterloo. Co-op term: DataPrint Robotron, Dresden, Germany (1991), image database for Meissen porcelain
+- CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO | Six Sigma Green Belt (General Industry, Villanova)
+- FOIPPA Foundations certificate (BC); repeated HIPAA training (clinical and health insurance)
+- AWS Certified AI Practitioner; Tableau Desktop Specialist
+- Executive education (multi-month programs): MIT Professional Education Digital Transformation, Wharton Business Analytics, IBM Data Science Professional Certificate
 
 ## Elsewhere
 
-[Website](https://davidrintoul.info) ·
-[LinkedIn](https://www.linkedin.com/in/david-rintoul/) ·
-[Resume](https://davidrintoul.info/resume.pdf)
+[Website](https://davidrintoul.info) · [LinkedIn](https://www.linkedin.com/in/david-rintoul) · [Credly](https://www.credly.com/users/drintoul/badges/credly) · Résumés: [Technical](https://davidrintoul.info/resume.pdf) · [Victoria](https://davidrintoul.info/resume-victoria.pdf) · [Transformation](https://davidrintoul.info/resume-program.pdf)
