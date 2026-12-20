@@ -71,8 +71,8 @@ At Disney, I built an AWS-hosted vulnerability pipeline correlating internal sca
 ## Education & Credentials
 
 - B.A.Sc., Computer Engineering, University of Waterloo. Co-op term: DataPrint Robotron, Dresden, Germany (1991), image database for Meissen porcelain
-- CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO | Six Sigma Green Belt (General Industry, Villanova, 2009)
-- FOIPPA Foundations certificate (BC); repeated HIPAA training (clinical and health insurance)
+- CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO | Six Sigma Green Belt (General Industry, Villanova)
+- FOIPPA Foundations certificate (BC); repeated HIPAA trainings (clinical and health insurance)
 - AWS Certified AI Practitioner; Tableau Desktop Specialist
 - Executive education (multi-month programs): MIT Professional Education Digital Transformation, Wharton Business Analytics, IBM Data Science Professional Certificate
 
