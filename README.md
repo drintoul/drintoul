@@ -84,4 +84,4 @@ At Disney, I built an AWS-hosted vulnerability pipeline correlating internal sca
 
 ## Elsewhere
 
-[Website](https://davidrintoul.info) · [LinkedIn](https://www.linkedin.com/in/david-rintoul) · [Credly](https://www.credly.com/users/drintoul/badges/credly) · Résumés: [Technical](https://davidrintoul.info/resume.pdf) · [Victoria](https://davidrintoul.info/resume-victoria.pdf) · [Transformation](https://davidrintoul.info/resume-program.pdf)
+[Website](https://davidrintoul.info) · [LinkedIn](https://www.linkedin.com/in/david-rintoul) · [Credly](https://www.credly.com/users/drintoul/badges/credly) · Résumés: [Technical](https://davidrintoul.info/resume.pdf) · [Victoria](https://davidrintoul.info/resume-victoria.pdf) · [Transformation](https://davidrintoul.info/resume-program.pdf) · [Cybersecurity](https://davidrintoul.info/resume-cybersecurity)
