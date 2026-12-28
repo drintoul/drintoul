@@ -68,10 +68,16 @@ At Disney, I built an AWS-hosted vulnerability pipeline correlating internal sca
 - **Siemens** Director of Alliances, Santa Clara and Munich headquarters, $3M incremental Microsoft software revenue; Senior Product Manager, lifecycle costs cut 66%
 - **Diving & Hyperbaric Medicine** Operations & Safety Director, EMT, Certified Hyperbaric Technologist (CHT), Instructor Trainer; 150+ member volunteer program, average tenure 14 months, time-to-productivity 8 months to 3 months, zero-incident record across thousands of dives
 
+## Current Study
+
+- IBM Lead AI Transformation: Strategy, Governance & Execution Professional Certificate (December 2026 to January 2027)
+- IBM RAG and Agentic AI Professional Certificate (in progress)
+
 ## Education & Credentials
 
 - B.A.Sc., Computer Engineering, University of Waterloo. Co-op term: DataPrint Robotron, Dresden, Germany (1991), image database for Meissen porcelain
 - CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO | Six Sigma Green Belt (General Industry, Villanova)
+- KCNA (Kubernetes and Cloud Native Associate), The Linux Foundation, 2026
 - FOIPPA Foundations certificate (BC); repeated HIPAA trainings (clinical and health insurance)
 - AWS Certified AI Practitioner; Tableau Desktop Specialist
 - Executive education (multi-month programs): MIT Professional Education Digital Transformation, Wharton Business Analytics, IBM Data Science Professional Certificate
