@@ -1,10 +1,11 @@
+
 # David R. Rintoul, CISSP
 
 **AI Solutions Architect | Agentic AI with Guardrails, Data Governance and Security | CISSP, CDMP, CAIP**
 
-I build AI systems that stay deployed: cited sources, access controls, audit logging, and operations that hold up after launch. I help agile companies implement AI with guardrails at department level, where decisions are close to the work.
+I build AI systems that stay deployed: cited sources, access controls, audit logging, and operations that hold up after launch. I help agile companies implement AI with guardrails, with your data under your control.
 
-Twenty-plus years across enterprise software, data systems and product leadership at Microsoft global headquarters and Siemens headquarters in Santa Clara and Munich, plus consulting at Disney, Charles Schwab and Evernorth. Based in Abbotsford, BC, relocating to Victoria, March 2027. Dual citizen (Canada & US), authorized to work in both countries without sponsorship.
+Twenty-plus years across enterprise software, data systems and product leadership at Microsoft HQ in Redmond and Siemens HQs in Santa Clara and Munich, plus consulting at Disney, Charles Schwab and Evernorth. Based in Abbotsford, BC, relocating to Victoria, March 2027. Dual citizen (Canada & US), authorized to work in both countries without sponsorship.
 
 ## Featured Projects
 
@@ -18,7 +19,7 @@ Self-hosted local AI stack in a single Docker Compose deployment: Ollama model i
 Self-hosted RAG chatbot that indexes a website once, then answers visitor questions from that persistent corpus through checkpointed LangGraph workflows, using local Ollama models and a self-hosted Firecrawl pipeline. Includes an embeddable chat widget and an audit log of every question and outcome.
 
 ### [Tableau XML Parse](https://github.com/drintoul/tableau-xml-parse)
-Recovered dependency visibility from an enterprise Tableau environment where hundreds of unmanaged, unversioned workbooks had accumulated, so database teams could assess downstream impact of schema changes before breaking dashboards.
+Parses Tableau workbook XML to answer "where used?" for calculated fields across hundreds of unmanaged, unversioned workbooks: identifies formulas calculated differently in different workbooks and aligns published workbooks with the underlying schema columns, so database teams can assess downstream impact of schema changes before breaking dashboards.
 
 ### [IBM Data Science Capstone](https://github.com/drintoul/ibm-applied-data-science)
 Geospatial clustering for CoreLife Eatery Florida site selection: geocoding, demographic and Foursquare venue data, clustered candidate neighbourhoods in Jacksonville, Orlando, South Florida and Tampa Bay.
@@ -30,9 +31,10 @@ Enter an address and find nearby neighbourhoods with a similar mix of amenities,
 
 I designed, built and operate a self-hosted agentic AI platform for a live travel business. Access-controlled by design, not publicly exposed. It combines:
 
-- LangGraph orchestration with planning, subagents and context management
+- Checkpointed LangGraph orchestration with planning, subagents and context management
+- Human-in-the-loop review before publication
 - 20+ Model Context Protocol (MCP) tools
-- Retrieval-augmented generation (RAG) with required citations and source validation
+- Retrieval-augmented generation (RAG) with required citations and source validation over curated sources: vendor websites and proprietary supplier information
 - Qdrant vector search and Neo4j knowledge graphs
 - Ollama local LLM inference on self-hosted GPU infrastructure
 - Self-hosted web crawling and browser automation
@@ -49,9 +51,9 @@ At Disney, I built an AWS-hosted vulnerability pipeline correlating internal sca
 
 ## Technology
 
-**Agentic AI Systems** Python, LangChain, LangGraph, MCP tool design, RAG with required citations, local LLM inference, web crawling and browser automation
+**Agentic AI Systems** Python, LangChain, LangGraph, MCP tool design, REST APIs and webhooks, RAG with required citations and source validation (embeddings and chunking for vector retrieval), prompt engineering, LLM platforms and APIs (Google Gemini, OpenAI-compatible), AI-assisted development (Muse, Devin (formerly Windsurf)), local LLM inference, web crawling and browser automation
 
-**Data & Knowledge Systems** Neo4j knowledge graphs, Qdrant vector search, relational (SQL) and NoSQL databases
+**Data & Knowledge Systems** Neo4j knowledge graphs, Qdrant vector search, relational (SQL) and NoSQL databases, Jupyter notebooks
 
 **Platform & Operations** AWS (Azure/GCP adaptable), Docker, Kubernetes, Linux, self-hosted GPU infrastructure, CI/CD, self-hosted Langfuse observability, zero-trust security
 
@@ -60,12 +62,12 @@ At Disney, I built an AWS-hosted vulnerability pipeline correlating internal sca
 ## Background
 
 - **Voyages By Dave** Founder & AI Platform Architect, self-hosted agentic system in production for a live travel business
-- **Charles Schwab** Tableau lineage tool tracing calculated fields across hundreds of unversioned workbooks; Alteryx workflow redesign cut server load 84%
+- **Charles Schwab** Python XML tool answering "where used?" for Tableau calculated fields across hundreds of workbooks; Alteryx workflow redesign cut server load 84%
 - **Evernorth** rebuilt data pipelines, reliability from about 65% to 99.9%; foundational graph databases
 - **Disney** AWS vulnerability pipeline replacing busy work with automated correlation
 - **WellCare** ML model predicting member non-renewal, 94% accuracy, 30% retention increase from targeted outreach; reclaimed 24% of expensive, over-requested Alteryx licenses
-- **Microsoft** Senior Program Manager, global headquarters, restructured 200+ partner program; Senior Product Manager, OEM licensing
-- **Siemens** Director of Alliances, Santa Clara and Munich headquarters, $3M incremental Microsoft software revenue; Senior Product Manager, lifecycle costs cut 66%
+- **Microsoft** Senior Program Manager, Redmond HQ, restructured 200+ partner program; Senior Product Manager, OEM licensing
+- **Siemens** Director of Alliances, Siemens HQs in Santa Clara and Munich, $3M incremental Microsoft software revenue; Senior Product Manager, lifecycle costs cut 66%
 - **Diving & Hyperbaric Medicine** Operations & Safety Director, EMT, Certified Hyperbaric Technologist (CHT), Instructor Trainer; 150+ member volunteer program, average tenure 14 months, time-to-productivity 8 months to 3 months, zero-incident record across thousands of dives
 
 ## Current Study
@@ -76,7 +78,7 @@ At Disney, I built an AWS-hosted vulnerability pipeline correlating internal sca
 ## Education & Credentials
 
 - B.A.Sc., Computer Engineering, University of Waterloo. Co-op term: DataPrint Robotron, Dresden, Germany (1991), image database for Meissen porcelain
-- CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO | Six Sigma Green Belt (General Industry, Villanova)
+- CISSP | CDMP (Data Governance) | CAIP (AI Professional) | CSPO (Certified Scrum Product Owner) | Six Sigma Green Belt (General Industry, Villanova)
 - KCNA (Kubernetes and Cloud Native Associate), The Linux Foundation, 2026
 - FOIPPA Foundations certificate (BC); repeated HIPAA trainings (clinical and health insurance)
 - AWS Certified AI Practitioner; Tableau Desktop Specialist
