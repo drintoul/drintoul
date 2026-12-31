@@ -12,7 +12,7 @@ Twenty-plus years across enterprise software, data systems and product leadershi
 ### [Is It Canadian?](https://github.com/drintoul/is-it-canadian)
 Evidence-grounded agentic AI that searches and scrapes authoritative sources, uses an LLM for classification, then deterministically verifies its cited evidence before accepting the result.
 
-### [Local AI Stack](https://github.com/drintoul/local-ai-stack)
+### [Local AI Stack](https://github.com/drintoul/selfhosted-ai-stack)
 Self-hosted local AI stack in a single Docker Compose deployment: Ollama model inference, web scraping and Playwright browser automation exposed to agents over MCP, SearXNG search, and Langfuse observability. No outbound LLM calls.
 
 ### [Chatbot Concierge](https://github.com/drintoul/chatbot-concierge)
